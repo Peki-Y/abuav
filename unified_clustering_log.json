@@ -1,0 +1,107 @@
+{
+  "step1": {
+    "lambda_center": 50000.0,
+    "lambda_scale": 1.0,
+    "buffer_center": 15000000.0,
+    "buffer_scale": 5000000.0
+  },
+  "step2": {
+    "pearson_r": null,
+    "spearman_r": null,
+    "vif": null,
+    "collinear_flag": true,
+    "extreme_collinear": true,
+    "thresholds": {
+      "pearson_thresh": 0.7,
+      "vif_thresh": 5.0,
+      "extreme_pearson": 0.9,
+      "extreme_vif": 10.0
+    }
+  },
+  "step3": {
+    "method": "PCA",
+    "explained_variance_ratio": [
+      1.0,
+      0.0
+    ],
+    "components": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "pc1_range": [
+      -1.0761904761904761,
+      0.9238095238095239
+    ]
+  },
+  "step4": {
+    "gamma": 1.0,
+    "spatial_range": {
+      "x": [
+        -0.8314284512092082,
+        1.3884526754866222
+      ],
+      "y": [
+        -0.7456759483657983,
+        0.7888924292919255
+      ]
+    },
+    "priority_range": [
+      -1.0,
+      1.0
+    ]
+  },
+  "step5": {
+    "hdbscan_params": {
+      "min_cluster_size": 3,
+      "min_samples": 1,
+      "cluster_selection_method": "eom",
+      "metric": "euclidean"
+    },
+    "results": {
+      "n_clusters": 4,
+      "n_noise": 4,
+      "noise_rate": 0.19047619047619047,
+      "cluster_sizes": {
+        "0": 3,
+        "1": 6,
+        "2": 3,
+        "3": 5
+      }
+    }
+  },
+  "step7": {
+    "n_valid_clusters": 4,
+    "cluster_sizes": {
+      "0": 3,
+      "1": 6,
+      "2": 3,
+      "3": 5
+    },
+    "total_noise": 4
+  },
+  "step8": {
+    "avg_spatial_radius": 273.9555933818466,
+    "avg_priority_iqr": 0.33749999999999997,
+    "noise_rate": 0.19047619047619047,
+    "silhouette_score": 0.4881454633406554,
+    "parameter_record": {
+      "gamma": 1.0,
+      "min_cluster_size": 3,
+      "min_samples": 1,
+      "cluster_selection_method": "eom",
+      "collinearity_thresholds": {
+        "pearson_thresh": 0.7,
+        "vif_thresh": 5.0,
+        "extreme_pearson": 0.9,
+        "extreme_vif": 10.0
+      }
+    },
+    "suggestions": []
+  }
+}

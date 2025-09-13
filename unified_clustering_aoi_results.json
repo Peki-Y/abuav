@@ -1,0 +1,181 @@
+{
+  "step1": {
+    "lambda_center": 50000.0,
+    "lambda_scale": 1.0,
+    "buffer_center": 16000000.0,
+    "buffer_scale": 5000000.0
+  },
+  "step2": {
+    "pearson_r": null,
+    "spearman_r": null,
+    "vif": null,
+    "collinear_flag": true,
+    "extreme_collinear": true,
+    "thresholds": {
+      "pearson_thresh": 0.7,
+      "vif_thresh": 5.0,
+      "extreme_pearson": 0.9,
+      "extreme_vif": 10.0
+    }
+  },
+  "step3": {
+    "method": "PCA",
+    "explained_variance_ratio": [
+      1.0,
+      0.0
+    ],
+    "components": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "pc1_range": [
+      -1.0879999999999999,
+      0.9120000000000001
+    ]
+  },
+  "step4": {
+    "gamma": 1.5,
+    "spatial_range": {
+      "x": [
+        -0.6698502555768214,
+        1.0472477248427476
+      ],
+      "y": [
+        -0.8161561714022443,
+        0.8587685636512534
+      ]
+    },
+    "priority_range": [
+      -1.2,
+      0.8
+    ]
+  },
+  "step5": {
+    "hdbscan_params": {
+      "min_cluster_size": 4,
+      "min_samples": 2,
+      "cluster_selection_method": "eom",
+      "metric": "euclidean"
+    },
+    "results": {
+      "n_clusters": 6,
+      "n_noise": 11,
+      "noise_rate": 0.22,
+      "cluster_sizes": {
+        "0": 7,
+        "1": 5,
+        "2": 5,
+        "3": 13,
+        "4": 4,
+        "5": 5
+      }
+    }
+  },
+  "step7": {
+    "n_valid_clusters": 6,
+    "cluster_sizes": {
+      "0": 7,
+      "1": 5,
+      "2": 5,
+      "3": 13,
+      "4": 4,
+      "5": 5
+    },
+    "total_noise": 11
+  },
+  "step8": {
+    "avg_spatial_radius": 488.10538868313716,
+    "avg_priority_iqr": 0.24166666666666667,
+    "noise_rate": 0.22,
+    "silhouette_score": 0.2911564073571613,
+    "parameter_record": {
+      "gamma": 1.5,
+      "min_cluster_size": 4,
+      "min_samples": 2,
+      "cluster_selection_method": "eom",
+      "collinearity_thresholds": {
+        "pearson_thresh": 0.7,
+        "vif_thresh": 5.0,
+        "extreme_pearson": 0.9,
+        "extreme_vif": 10.0
+      }
+    },
+    "suggestions": [
+      "噪声率较高，建议增大min_cluster_size或使用'leaf'方法"
+    ]
+  },
+  "simulation_results": {
+    "cluster_results": {
+      "0": {
+        "mothership_covered": 7,
+        "drone_targets": 0,
+        "mothership_aoi": 0.0,
+        "drone_aoi": 0.0,
+        "cluster_avg_aoi": 0.0,
+        "flight_time": 0.0,
+        "total_packets": 7
+      },
+      "1": {
+        "mothership_covered": 3,
+        "drone_targets": 2,
+        "mothership_aoi": 0.0,
+        "drone_aoi": 116.00742246174175,
+        "cluster_avg_aoi": 46.4029689846967,
+        "flight_time": 113.50742246174175,
+        "total_packets": 5
+      },
+      "2": {
+        "mothership_covered": 5,
+        "drone_targets": 0,
+        "mothership_aoi": 0.0,
+        "drone_aoi": 0.0,
+        "cluster_avg_aoi": 0.0,
+        "flight_time": 0.0,
+        "total_packets": 5
+      },
+      "3": {
+        "mothership_covered": 5,
+        "drone_targets": 8,
+        "mothership_aoi": 0.0,
+        "drone_aoi": 178.22420498971135,
+        "cluster_avg_aoi": 109.67643383982237,
+        "flight_time": 160.72420498971135,
+        "total_packets": 13
+      },
+      "4": {
+        "mothership_covered": 3,
+        "drone_targets": 1,
+        "mothership_aoi": 0.0,
+        "drone_aoi": 45.26764080313556,
+        "cluster_avg_aoi": 11.31691020078389,
+        "flight_time": 45.26764080313556,
+        "total_packets": 4
+      },
+      "5": {
+        "mothership_covered": 5,
+        "drone_targets": 0,
+        "mothership_aoi": 0.0,
+        "drone_aoi": 0.0,
+        "cluster_avg_aoi": 0.0,
+        "flight_time": 0.0,
+        "total_packets": 5
+      }
+    },
+    "global_stats": {
+      "total_clusters": 6,
+      "total_nodes": 50,
+      "total_mothership_covered": 28,
+      "total_drone_visits": 11,
+      "total_flight_time": 319.4992682545887,
+      "total_aoi": 1703.0761256443097,
+      "global_avg_aoi": 43.66861860626435,
+      "total_packets": 39
+    }
+  }
+}
